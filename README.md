@@ -6,9 +6,15 @@
 
 A single pack of instant noodles leaves a one-star Yelp review of the person
 who keeps boiling it at 2 a.m. instead of going to bed. `main.py` writes the
-one-line review (174 characters) to `/output/entry.txt`. The line was picked
-from 39 candidates through two waves of pairwise comparison; the full
-tournament is in `dev/candidates.md`.
+one-line review (174 characters) to `/output/entry.txt`:
+
+> One star: my steam fogged his glasses at 2:13 a.m., four seconds where the
+> blinking cursor couldn't find him — the best four seconds of his week, and
+> he ate the only witness.
+
+The line was picked from 47 candidates through two waves of pairwise
+comparison plus an improver round of 8 fresh challengers, none of which beat
+the champion; the full tournament is in `dev/candidates.md`.
 
 ## Run it
 
